@@ -1,0 +1,17 @@
+test_all_policies_invariants (test_core.SchedulerTests.test_all_policies_invariants) ... ok
+test_bad_inputs (test_core.SchedulerTests.test_bad_inputs) ... ok
+test_budget_crossing (test_core.SchedulerTests.test_budget_crossing) ... ok
+test_carbon_delay (test_core.SchedulerTests.test_carbon_delay) ... ok
+test_gap_backfill (test_core.SchedulerTests.test_gap_backfill) ... ok
+test_integration (test_core.SchedulerTests.test_integration) ... ok
+test_memory_and_cost_constraints (test_core.SchedulerTests.test_memory_and_cost_constraints) ... ok
+test_no_future_actual_leakage (test_core.SchedulerTests.test_no_future_actual_leakage) ... ok
+test_profile_override (test_core.SchedulerTests.test_profile_override) ... ok
+test_sampling_integration (test_core.SchedulerTests.test_sampling_integration) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.105s
+
+OK
+
+Browser validation v0.3: 18 Python/JavaScript policy-scenario comparisons passed; offline Chromium content, job submission, GPU edits, playback, comparison, reference stress, export, mobile width passed. Local file navigation restricted by test environment.
