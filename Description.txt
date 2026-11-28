@@ -1,0 +1,9 @@
+Carbon & Cost-Aware GPU Cluster Scheduling Engine | Python, JavaScript, NVIDIA NVML, Multi-Objective Optimization
+
+Developed a sustainable AI infrastructure engine for heterogeneous GPU clusters, integrating workload energy estimation, carbon-aware scheduling, and infrastructure cost optimization.
+
+Designed a constrained multi-objective scheduling algorithm balancing execution latency, energy consumption, carbon emissions, and compute costs under GPU memory, deadline, and budget constraints.
+
+Benchmarked six scheduling policies across 1,900 synthetic workloads, achieving 24.4% lower simulated carbon emissions, 11.9% lower energy consumption, and 2.5% lower compute costs compared to FIFO under standard workload conditions.
+
+Built an interactive simulation dashboard featuring GPU resource visualization, workload execution timelines, configurable optimization policies, and stress testing.
