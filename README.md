@@ -1,6 +1,6 @@
 # GreenCluster
 
-**Predictive carbon- and cost-aware GPU cluster scheduling**
+**Predictive Carbon- and Cost-Aware GPU Cluster Scheduling Engine**
 
 GreenCluster is a runnable AI infrastructure research prototype, inspired by energy observability systems such as CodeCarbon and by carbon-aware cluster scheduling. Unlike an emissions logger, it chooses a GPU and a start time subject to memory, deadline and optional cost/carbon budgets. It includes a model-based scheduler, synthetic trace replay, baseline policies, and an optional real NVIDIA device power profiler.
 
